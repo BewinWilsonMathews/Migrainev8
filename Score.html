@@ -469,13 +469,13 @@ async function calculateLikertScore() {
   let redirectPage = "";
 
   if (total <= 49) {
-    redirectPage = "G1.html";
+    redirectPage = "G3.html";
   } else if (total <= 55) {
-    redirectPage = "G2.html";
+    redirectPage = "G3.html";
   } else if (total <= 59) {
     redirectPage = "G3.html";
   } else {
-    redirectPage = "G4.html";
+    redirectPage = "G3.html";
   }
 
   // === Save to Database ===
@@ -512,3 +512,4 @@ async function calculateLikertScore() {
 </script>
 </body>
 </html>
+
